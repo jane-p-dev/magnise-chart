@@ -3,7 +3,7 @@ import {MatCard, MatCardContent, MatCardHeader, MatCardTitle} from "@angular/mat
 import {NgForOf, NgIf} from "@angular/common";
 import {MatProgressSpinner} from "@angular/material/progress-spinner";
 import {InstrumentsService, Instrument} from '../../services';
-import {catchError, finalize, of, Subscription, tap} from 'rxjs';
+import { Subscription} from 'rxjs';
 import {InstrumentSelectionService} from '../../services/instrument-selection.service';
 import {RealTimeBarsService} from '../../services/real-time-bars.service';
 

@@ -10,11 +10,6 @@ import {MatButton} from "@angular/material/button";
 import {Instrument, InstrumentsService} from "../../services";
 import {InstrumentSelectionService} from "../../services/instrument-selection.service";
 
-interface MarketDataItem {
-    title: string;
-    value: string;
-}
-
 @Component({
     selector: 'app-subscribe-block',
     standalone: true,

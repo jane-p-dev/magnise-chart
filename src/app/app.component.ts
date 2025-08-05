@@ -7,7 +7,7 @@ import {ChartingDataComponent} from "./components/charting-data/charting-data.co
 @Component({
   selector: 'app-root',
   standalone: true,
-    imports: [RouterOutlet, SubscribeBlockComponent, MarketDataComponent, ChartingDataComponent],
+    imports: [SubscribeBlockComponent, MarketDataComponent, ChartingDataComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })

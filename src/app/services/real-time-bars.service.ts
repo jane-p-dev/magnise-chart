@@ -1,5 +1,5 @@
 import { Injectable, OnDestroy } from '@angular/core';
-import { Observable, Subject, BehaviorSubject, Subscription } from 'rxjs';
+import { Subject, BehaviorSubject, Subscription } from 'rxjs';
 import { AuthService } from './auth.service';
 import { Bar } from './bars.service';
 
@@ -288,8 +288,6 @@ export class RealTimeBarsService implements OnDestroy {
   private sendSubscriptionMessage(
     instrumentId: string,
     provider: string,
-    interval: number,
-    periodicity: string,
     subscribe: boolean
   ): void {
     if (!this.socket || this.socket.readyState !== WebSocket.OPEN) {
