@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import {SubscribeBlockComponent} from "./components/subscribe-block/subscribe-block.component";
 import {MarketDataComponent} from "./components/market-data/market-data.component";
 import {ChartingDataComponent} from "./components/charting-data/charting-data.component";
