@@ -1,0 +1,17 @@
+.subscribe-block {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+
+    ::ng-deep {
+        .mdc-text-field--filled:not(.mdc-text-field--disabled) {
+            background-color: var(--mdc-protected-button-container-color, var(--mat-app-surface));
+        }
+        .mat-mdc-raised-button:not(:disabled) {
+            color: var(--mdc-filled-text-field-label-text-color, var(--mat-app-on-surface-variant));
+            font-size: var(--mdc-filled-text-field-label-text-size, var(--mat-app-body-large-size));
+            font-weight: var(--mdc-filled-text-field-label-text-weight, var(--mat-app-body-large-weight));
+        }
+    }
+}
+

@@ -1,0 +1,21 @@
+
+    <div class="subscribe-block">
+        <form class="subscribe-form">
+            <mat-form-field class="subscribe-full-width">
+                <mat-label>Symbol</mat-label>
+                <input type="text"
+                       placeholder="Pick one"
+                       aria-label="Number"
+                       matInput
+                       [formControl]="controlOptions"
+                       [matAutocomplete]="auto">
+                <mat-autocomplete #auto="matAutocomplete">
+                    @for (option of filteredOptions | async; track option) {
+                        <mat-option [value]="option">{{ option }}</mat-option>
+                    }
+                </mat-autocomplete>
+            </mat-form-field>
+        </form>
+        <button mat-raised-button (click)="onSubscribe()">Subscribe</button>
+    </div>
+

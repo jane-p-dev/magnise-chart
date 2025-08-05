@@ -1,0 +1,17 @@
+<mat-card appearance="outlined">
+    <mat-card-content>
+        <h3>Charting data:</h3>
+
+        <div *ngIf="loading" class="loading-container">
+            <mat-progress-spinner mode="indeterminate" diameter="40"></mat-progress-spinner>
+            <p>Loading chart data...</p>
+        </div>
+
+        <div *ngIf="error" class="error-message">
+            {{ error }}
+        </div>
+
+        <div #chartContainer class="chart-container"></div>
+    </mat-card-content>
+</mat-card>
+
